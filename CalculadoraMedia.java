@@ -6,7 +6,7 @@ public class CalculadoraMedia {
     private static double calcularMedia(double a, double b, double c) {
         return (a + b + c) / 3;
     }
-
+// oi
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
