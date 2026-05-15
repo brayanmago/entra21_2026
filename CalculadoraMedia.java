@@ -4,7 +4,7 @@ public class CalculadoraMedia {
 
     // Método para calcular a média de três números
     private static double calcularMedia(double a, double b, double c) {
-        return (a + b + c) / 3;
+        return (a + b + c) / 3; //sfdgsdf
     }
 // oi
     public static void main(String[] args) {
